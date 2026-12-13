@@ -11,7 +11,7 @@
   ],
   "films": [
     {
-      "rank": 2,
+      "rank": 3,
       "title": "Mother Mary",
       "filmId": "mother-mary",
       "grade": "A-",
@@ -84,7 +84,7 @@
       "reason": "Pee Wee's Big Socialist Adventure with a live action hentai scene"
     },
     {
-      "rank": 3,
+      "rank": 4,
       "title": "28 Years Later: The Bone Temple",
       "filmId": "28-years-later-the-bone-temple",
       "grade": "A-",
@@ -112,7 +112,7 @@
       "reason": "2 hours of \"what the hell\" without a good story. a little meta, but I wanted more"
     },
     {
-      "rank": 4,
+      "rank": 5,
       "title": "Wildwood",
       "filmId": "wildwood",
       "grade": "B+",
@@ -126,7 +126,7 @@
       "reason": "Pretty fine B-list horror, only about 10 good minutes with a twilight zone esque ending"
     },
     {
-      "rank": 5,
+      "rank": 2,
       "title": "You can see everything",
       "filmId": "you-can-see-everything",
       "grade": "A",
