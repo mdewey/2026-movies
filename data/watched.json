@@ -11,7 +11,7 @@
   ],
   "films": [
     {
-      "rank": 3,
+      "rank": 4,
       "title": "Mother Mary",
       "filmId": "mother-mary",
       "grade": "A",
@@ -140,7 +140,7 @@
       "reason": ""
     },
     {
-      "rank": 4,
+      "rank": 3,
       "title": "Primetime",
       "filmId": "primetime",
       "grade": "A",
