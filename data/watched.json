@@ -33,7 +33,7 @@
       "withPartner": true
     },
     {
-      "rank": 10,
+      "rank": 11,
       "title": "Masters of the Universe",
       "filmId": "masters-of-the-universe",
       "grade": "B",
@@ -41,7 +41,7 @@
       "withPartner": true
     },
     {
-      "rank": 11,
+      "rank": 12,
       "title": "The Odyssey",
       "filmId": "the-odyssey",
       "grade": "B",
@@ -63,7 +63,7 @@
       "reason": "didn't vibe with me, was more frustrating than enjoyable"
     },
     {
-      "rank": 12,
+      "rank": 13,
       "title": "Jackass: Best and Last",
       "filmId": "jackass-best-and-last",
       "grade": "B+",
@@ -77,7 +77,7 @@
       "reason": "Insta classic, technical really well done, scifi plus competency porn"
     },
     {
-      "rank": 13,
+      "rank": 14,
       "title": "I Love Boosters",
       "filmId": "i-love-boosters",
       "grade": "C+",
@@ -140,7 +140,7 @@
       "reason": ""
     },
     {
-      "rank": 14,
+      "rank": 10,
       "title": "Primetime",
       "filmId": "primetime",
       "grade": "A",
