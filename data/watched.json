@@ -145,6 +145,13 @@
       "filmId": "primetime",
       "grade": "A",
       "reason": "You know how this looks, right? Surreal morally grey dark comedy drama"
+    },
+    {
+      "rank": 20,
+      "title": "Paper Tiger",
+      "filmId": "paper-tiger",
+      "grade": "",
+      "reason": ""
     }
   ]
 }
